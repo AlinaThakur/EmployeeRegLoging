@@ -18,6 +18,8 @@ public class EmpController {
 	private EmpService service;
 
 	@GetMapping("/register")
+//	"Model is an interface in Spring MVC used to transfer data from the controller to the view layer such as JSP or Thymeleaf."
+	// Model is used to send data from controller to the registration page
 	public String Register(Model model) {
 		 model.addAttribute("emp",new Employee());
 		return "register";

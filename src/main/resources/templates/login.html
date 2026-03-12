@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+</head>
+
+<div th:if="${param.error}">
+Invalid Username and Password
+</div>
+
+<div th:if="${param.logout}">
+Logout Successfully
+</div>
+
+<body>
+<h2>Login</h2>
+<form th:action="@{/login}" method="post">
+<!-- Spring Security default parameter: username -->
+<!-- If login form uses name="username" → no configuration needed
+If login form uses another name (empname/email) → use usernameParameter() -->
+<!-- // login form uses name="empname" instead of default username  -->
+<input type="text" name="username" placeholder="Enter name"/><br><br><br>
+<input type="password" name="password" placeholder="Enter Password"/><br><br><br>
+<button type="submit">Login</button>
+</form>
+<br>
+<a th:href="@{/register}">Register</a>
+</body>
+</html>

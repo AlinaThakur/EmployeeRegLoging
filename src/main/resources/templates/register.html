@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Register</title>
+</head>
+<body>
+<h2>Register</h2>
+<form th:action="@{/regEmp}" method="post">
+<input type="text" name="empname" placeholder="Enter Name"/><br><br><br>
+<input type="email" name="email" placeholder="Enter Email"/><br><br><br>
+<input type="password" name="password" placeholder="Enter Password"/><br><br><br>
+<button type="submit">Register</button>
+</form>
+<br>
+<a th:href="@{/login}">Login</a>
+</body>
+</html>
